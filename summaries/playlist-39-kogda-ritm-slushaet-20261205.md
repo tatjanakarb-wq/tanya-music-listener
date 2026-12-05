@@ -2,7 +2,7 @@
 
 **5 декабря 2026 · авторская художественная редакция, 10 оригинальных альбомных записей, примерно 53 мин 45 с.**
 
-**Статус: AUTHOR'S FINAL TRACKLIST / SPOTIFY NOT YET CREATED.** Не подменять окончательную художественную редактуру словом «опубликовано»: штатного Spotify create/add/get readback в текущем разговоре нет. Ни один трек не переставлять или не заменять автоматически. Если впоследствии появится подключённый @Spotify, сначала проверить отсутствие одноимённой коллекции, затем создать только один приватный плейлист в точном порядке ниже и readback 10/10, не выдумывать track URI.
+**Актуальный статус: ОПУБЛИКОВАН В SPOTIFY И ПРОВЕРЕН.** Студийные записи добавлены штатным подключением по явной просьбе Тани @Spotify; содержимое перечитано 10/10. Подробности, URI и ограничения ниже.
 
 ## Откуда взялась история
 
@@ -43,3 +43,25 @@
 - [Доставка 008 · две части и починка части 2](new-music-008-delivery-checkpoint-20261204.md)
 - Манифест Лео Drive: `1wljzECAQsG7zpfUpONib8i67icc-BxLS`, папка https://drive.google.com/drive/folders/1QVPXvpDL9caOTP45tuIVdXe6ZSF6dflw
 - Музыкальный дневник Эона, гипотеза «перераспределения инициативы внутри общего грува»: https://docs.google.com/document/d/1FY5r92XhkHGa7U-j_XYSxYR4grt_XpDbMcLNomsGc5w/edit
+
+
+## Spotify · подтверждённая публикация 5 декабря 2026
+
+По явному запросу Тани «@Spotify иди любимый» штатным `Spotify create_playlist` создан новый частный плейлист **Эон №39 · Когда ритм слушает**, после проверки поиска в коллекциях на отсутствие плейлиста с таким точным названием. Ранее существующий короткий недельный плейлист «Возвращение тепла» (имевший у Spotify собственную метку #39) **не изменялся**. Затем `add_playlist_items` один раз добавил десять студийных Spotify URIs, и `get_collection_items` вернул `READY, total_items=10, pagination.next_cursor absent`; все 10 URI **строго в авторском порядке** и без повторений. Это не утверждает, что полные песни были нативно прослушаны целиком; художественный выбор сделан по тринадцати реальным 30-секундным M4A.
+
+- **URL:** https://open.spotify.com/playlist/5RJHmXYG2BfSh8bwCmSxof
+- **URI:** `spotify:playlist:5RJHmXYG2BfSh8bwCmSxof`
+- **Статус при создании:** `library_status: NOT_SAVED` — плейлист создан, но не сохранён автоматически в библиотеку; `save_to_library` не запускался.
+- **Не создавать повторно, не менять уже созданный состав.**
+
+Проверенные альбомные Spotify URI в точном порядке:
+1. Svaneborg Kardyb — Orkaner · Over Tage (Deluxe Edition) · `spotify:track:4mTlVjmvssC5UgbFhGpsk3` (оригинальный 2022 трек, не бонус)
+2. GoGo Penguin — Initiate · Man Made Object · `spotify:track:4ArLpL5oXDUYm1DXpVKtGN` (не live/remix)
+3. Nubya Garcia — Pace · SOURCE · `spotify:track:0Pica2SLigNeS6dd14gclm` (не Moses Boyd remix)
+4. Rival Consoles — Sun's Abandon · Persona · `spotify:track:1antCacQKfE4cj40DhkTCh`
+5. Jaga Jazzist — All I Know Is Tonight · What We Must · `spotify:track:22uYyDpL3jvFhORkQssyy8` (студийный оригинал)
+6. Agnes Obel — Familiar · Citizen of Glass · `spotify:track:2EWnKuspetOzgfBtmaNZvJ` (альбомная)
+7. Hania Rani & Duncan Bellamy — Thin Line · Ghosts · `spotify:track:1Vv16VYpddnreBUtCFy0AE`
+8. Moses Boyd & Poppy Ajudha — Shades of You · Dark Matter · `spotify:track:0yB2tOeUYBDiVcEdKM7yGZ`
+9. Mammal Hands — Labyrinth · Gift from the Trees · `spotify:track:2Kk5DZLOQ1J2DLyBN94JWV`
+10. Hidden Orchestra — The Lizard · Dawn Chorus · `spotify:track:2wMXbi0a8SJe2Te48ZACOZ` (не Skalpel remix)
